@@ -40,7 +40,7 @@ RDS: 633.37 each month = 7600.44 each year
 
 Total : $2867 monthly = 34405 each year
 
-I am not surprised the Scenario B costs almost 1500 times more than scenario A! Amazon is known for being unseasonably pricey. They sell enterprises on the cost savings of not maintaining inhouse servers, but they are expensive on their own right. 
+I am not surprised the Scenario B costs almost 1500 times more than scenario A! Amazon is known for being unseasonably pricey. They sell enterprises on the cost savings of not maintaining inhouse servers, but they are expensive on their own right. AWS's own margin and the cost of maintaining specialized GPU infrastructure as also factors that greatly increase the price.
 
 I added a csv file to the same directory for furthur analysis. 
 
