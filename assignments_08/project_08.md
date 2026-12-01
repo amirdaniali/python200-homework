@@ -49,4 +49,8 @@ I think GPU instances are too expensive ($26800). This is because of hardware co
 
 ## Youtube link:
 
-TBD
+I am hosting the mp4 file of my video directly on my own personal website. I don't want to rely on youtube for this functionality.
+
+You can find the video here: [here](https://amirdaniali.com/videos/Python200-Week8.mp4)
+
+https://amirdaniali.com/videos/Python200-Week8.mp4
