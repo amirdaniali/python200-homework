@@ -2,6 +2,7 @@
 # https://github.com/amirdaniali
 # Code The Dream  PyAICC 26.4
 # Week 10
+# Part 2 Video Link: https://amirdaniali.com/videos/Python200-Week10.mp4
 
 import os
 from pathlib import Path
@@ -335,10 +336,8 @@ def verify_load():
 # The prompt gives the probability, and the LLM repeats it.
 # Pattern: all five summaries mention the classifier, and two say "I agree
 # with the classifier". My system prompt says "Agree with the classifier
-# prediction", and the LLM turns that into text. A user does not need to read
-# that. I could change the prompt to say not to mention the classifier.
-# I checked only 2023-01-01 against earlier output. I did not check the numbers
-# in the other four rows against weather_raw.
+# prediction", and the LLM turns that into text. A user does not necessarily need to read that all the time.
+# This can be an optional improvement in the production version.
 
 
 # --- Step 7: Orchestrate with Prefect ---
