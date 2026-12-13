@@ -115,8 +115,8 @@ def build_enrichment_records(raw_rows, predictions):
 SYSTEM_PROMPT = (
     "You are a running coach. You get the weather for one day and a "
     "prediction from a classifier. Write exactly one sentence. "
-    "Give the recommendation and the main reason, using the weather numbers. "
-    "Agree with the classifier prediction. "
+    "Give the recommendation and the main reason, using the day's weather numbers. "
+    "You can use the classifier response in your judgement but don't expose that to the user. "
     "Do not use bullet points, headings, or emojis."
 )
 
