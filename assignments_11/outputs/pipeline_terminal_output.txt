@@ -1,0 +1,37 @@
+# First run
+
+(.venv) PS M:\Make\CodeTheDream\python200-homework> py .\assignments_11\etl_pipeline.py
+17:20:48.610 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8958
+See https://www.prefect.io/docs/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+17:21:00.043 | INFO    | Flow run 'scarlet-mantis' - Beginning flow run 'scarlet-mantis' for flow 'etl-pipeline'
+17:21:13.236 | INFO    | Task run 'extract-c67' - Extracted 365 daily records from Open-Meteo
+17:21:13.246 | INFO    | Task run 'extract-c67' - Finished in state Completed()
+17:21:27.037 | INFO    | Task run 'load_raw-d8e' - Upserted 365 rows into weather_raw
+17:21:27.040 | INFO    | Task run 'load_raw-d8e' - Finished in state Completed()
+17:21:27.879 | INFO    | Task run 'transform-cef' - Records to transform: 0 (skipping 365 already enriched)
+17:21:27.881 | INFO    | Task run 'transform-cef' - Nothing to transform.
+17:21:27.888 | INFO    | Task run 'transform-cef' - Finished in state Completed()
+17:21:27.895 | INFO    | Task run 'load_enriched-3ce' - No new enrichment records to load.
+17:21:27.901 | INFO    | Task run 'load_enriched-3ce' - Finished in state Completed()
+17:21:27.902 | INFO    | Flow run 'scarlet-mantis' - Pipeline complete.
+17:21:27.968 | INFO    | Flow run 'scarlet-mantis' - Finished in state Completed()
+17:21:28.018 | INFO    | prefect - Stopping temporary server on http://127.0.0.1:8958
+
+# Second run
+(.venv) PS M:\Make\CodeTheDream\python200-homework> py .\assignments_11\etl_pipeline.py
+17:23:42.091 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8419
+See https://www.prefect.io/docs/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+17:23:50.137 | INFO    | Flow run 'nifty-lobster' - Beginning flow run 'nifty-lobster' for flow 'etl-pipeline'
+17:24:03.250 | INFO    | Task run 'extract-bb0' - Extracted 365 daily records from Open-Meteo
+17:24:03.256 | INFO    | Task run 'extract-bb0' - Finished in state Completed()
+17:24:17.933 | INFO    | Task run 'load_raw-c4b' - Upserted 365 rows into weather_raw
+17:24:17.946 | INFO    | Task run 'load_raw-c4b' - Finished in state Completed()
+17:24:31.093 | INFO    | Task run 'transform-49c' - Records to transform: 0 (skipping 365 already enriched)
+17:24:31.095 | INFO    | Task run 'transform-49c' - Nothing to transform.
+17:24:31.103 | INFO    | Task run 'transform-49c' - Finished in state Completed()
+17:24:31.112 | INFO    | Task run 'load_enriched-402' - No new enrichment records to load.
+17:24:31.120 | INFO    | Task run 'load_enriched-402' - Finished in state Completed()
+17:24:31.122 | INFO    | Flow run 'nifty-lobster' - Pipeline complete.
+17:24:31.180 | INFO    | Flow run 'nifty-lobster' - Finished in state Completed()
+17:24:31.239 | INFO    | prefect - Stopping temporary server on http://127.0.0.1:8419
+(.venv) PS M:\Make\CodeTheDream\python200-homework>
